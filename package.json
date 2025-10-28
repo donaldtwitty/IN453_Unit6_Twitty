@@ -1,0 +1,13 @@
+{
+  "name": "unit6-dressing-room-sim-js",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unit 6 Assignment: Threads and Simulation (JavaScript / Node.js with worker_threads + semaphore)",
+  "main": "src/runScenario.js",
+  "scripts": {
+    "scenario": "node src/runScenario.js --customers 20 --rooms 3 --items 0",
+    "scenarios:required": "node src/runScenarios.js",
+    "scenario:example": "node src/runScenario.js --customers 10 --rooms 3 --items 0 --seed 42"
+  },
+  "license": "MIT"
+}

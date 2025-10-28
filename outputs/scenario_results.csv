@@ -1,0 +1,4 @@
+customers,rooms,items_param,avg_items,elapsed_s,avg_usage_s,median_usage_s,max_usage_s,avg_wait_s,median_wait_s,max_wait_s
+10,3,0,2.9,1.951,0.524,0.523,0.952,0.662,0.719,1.482
+20,3,0,3.4,5.168,0.693,0.636,1.337,1.694,1.471,4.138
+20,3,0,3.5,5.391,0.719,0.623,1.355,1.619,1.513,3.965

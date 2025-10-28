@@ -1,0 +1,33 @@
+# Scenario customers=10, rooms=3, items=0, seed=42
+=== Scenario Summary (JS) ===
+Customers: 10 | Rooms: 3 | Items param: 0 (0=random up to 6)
+Elapsed (s): 1.951
+Average items: 2.900
+Average room usage time (s): 0.524
+Average wait time for room (s): 0.662
+Median wait (s): 0.719 | Max wait (s): 1.482
+Median usage (s): 0.523 | Max usage (s): 0.952
+
+
+# Scenario customers=20, rooms=3, items=0, seed=43
+=== Scenario Summary (JS) ===
+Customers: 20 | Rooms: 3 | Items param: 0 (0=random up to 6)
+Elapsed (s): 5.168
+Average items: 3.400
+Average room usage time (s): 0.693
+Average wait time for room (s): 1.694
+Median wait (s): 1.471 | Max wait (s): 4.138
+Median usage (s): 0.636 | Max usage (s): 1.337
+
+
+# Scenario customers=20, rooms=3, items=0, seed=44
+=== Scenario Summary (JS) ===
+Customers: 20 | Rooms: 3 | Items param: 0 (0=random up to 6)
+Elapsed (s): 5.391
+Average items: 3.500
+Average room usage time (s): 0.719
+Average wait time for room (s): 1.619
+Median wait (s): 1.513 | Max wait (s): 3.965
+Median usage (s): 0.623 | Max usage (s): 1.355
+
+
